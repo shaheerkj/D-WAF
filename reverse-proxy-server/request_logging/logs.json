@@ -1,0 +1,30 @@
+[
+  {
+    "id": "cdedd66c-d668-4e7d-a08c-f4e026c8b07a",
+    "timestamp": "2025-08-28T09:00:01.434733Z",
+    "client_ip": "127.0.0.1",
+    "host": "customer1.com",
+    "method": "GET",
+    "path": "/",
+    "headers": {
+      "Host": "customer1.com",
+      "User-Agent": "curl/8.14.1",
+      "Accept": "*/*"
+    },
+    "body": ""
+  },
+  {
+    "id": "13e7f73d-63ba-4395-9e8b-64981ce70af4",
+    "timestamp": "2025-08-28T09:18:11.123717Z",
+    "client_ip": "127.0.0.1",
+    "host": "customer1.com",
+    "method": "GET",
+    "path": "/",
+    "headers": {
+      "Host": "customer1.com",
+      "User-Agent": "curl/8.14.1",
+      "Accept": "*/*"
+    },
+    "body": ""
+  }
+]
